@@ -6,3 +6,6 @@ design/backup-*/
 design/*.png
 design/resume/*.before-*.html
 *-preview.png
+
+# Copy of the site for drag-and-drop hosting
+site-upload/
