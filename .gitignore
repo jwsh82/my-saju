@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Working files kept on this Mac only
+design/backup-*/
+design/*.png
+design/resume/*.before-*.html
+*-preview.png

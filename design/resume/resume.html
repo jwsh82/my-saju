@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Joshua Bumanlag – Resume</title>
+<style>
+@font-face{font-family:"Instrument Serif";src:url(../../fonts/instrument-serif-400.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-weight:400 700;src:url(../../fonts/bricolage-grotesque.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:400 600;src:url(../../fonts/atkinson-hyperlegible-next.woff2) format("woff2")}
+
+@page{size:A4;margin:0}
+:root{
+  --ink:#1d1a23; --body:#3b3542; --muted:#6c6475; --rule:#e3dee8;
+  --night:#241b33;   /* the site's night sky, for the header band */
+  --lamp:#9a5a22;    /* the site's lamp colour, darkened to read on white */
+  --serif:"Instrument Serif",Georgia,serif;
+  --label:"Bricolage Grotesque",system-ui,sans-serif;
+  --sans:"Atkinson Hyperlegible Next",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:210mm;font:400 9pt/1.42 var(--sans);color:var(--body);background:#fff}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+
+/* Header: a dark band like the site's opening scene */
+.top{background:var(--night);color:#efe9f3;padding:6.5mm 16mm 10mm;display:grid;grid-template-columns:auto 1fr auto;column-gap:6mm;align-items:center;position:relative;overflow:hidden}
+.photo{width:25mm;height:33.3mm;object-fit:cover;border-radius:1.2mm;display:block;box-shadow:0 0 0 .5pt rgba(233,180,126,.55)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.2mm;background:linear-gradient(90deg,#4b3a6b,#b07a63 55%,#e9b47e)}
+.name{font:400 36pt/0.95 var(--serif);letter-spacing:-.01em;color:#fff}
+.title{margin-top:2.4mm;font:500 11pt/1.3 var(--label);letter-spacing:-.005em;color:#e9b47e}
+.contact{font-size:8.9pt;line-height:1.6;text-align:right;color:#d9d1e0;padding-bottom:1.6mm}
+.contact a{color:#fff}
+
+/* Body: section names in a left rail, content on the right */
+main{padding:5.5mm 16mm 0}
+section{display:grid;grid-template-columns:25mm 1fr;column-gap:6mm;padding:3.4mm 0;border-top:.6pt solid var(--rule)}
+section:first-child{border-top:0;padding-top:1mm}
+h2{font:400 14.5pt/1.1 var(--serif);color:var(--ink);letter-spacing:-.005em}
+h3{font:500 9.9pt/1.28 var(--label);color:var(--ink);letter-spacing:-.005em}
+.sub{color:var(--muted)}
+.when{font:500 8.6pt/1.3 var(--label);color:var(--lamp);white-space:nowrap}
+
+.summary p{max-width:150mm}
+
+.jobs li{display:grid;grid-template-columns:1fr auto;column-gap:6mm;align-items:baseline}
+.jobs li+li{margin-top:1.7mm}
+.jobs .sub{grid-column:1}
+.jobs .note{grid-column:1/-1;margin-top:.6mm}
+
+.skills dl{display:grid;grid-template-columns:23mm 1fr;row-gap:.9mm;column-gap:4mm}
+.skills dt{font:500 8.6pt/1.45 var(--label);color:var(--muted)}
+
+.projects ul{display:grid;grid-template-columns:1fr 1fr;column-gap:7mm;row-gap:2mm}
+.projects p{font-size:8.6pt;line-height:1.36}
+.projects .stack{font:500 7.9pt/1.35 var(--label);color:var(--lamp);margin-top:.3mm}
+
+.schools li{display:grid;grid-template-columns:1fr auto;column-gap:6mm;align-items:baseline}
+.schools li+li{margin-top:1.7mm}
+.trio h3{font-size:9.6pt}
+.trio{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;column-gap:8mm}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img class="photo" src="photo.webp" alt="Photo of Joshua Bumanlag">
+  <div>
+    <h1 class="name">Joshua Bumanlag</h1>
+    <p class="title">Software Engineer and UX Designer</p>
+  </div>
+  <div class="contact">
+    Manila City, Philippines<br>
+    <a href="tel:+639239429618">+63 923 942 9618</a><br>
+    <a href="mailto:jwsh82official@gmail.com">jwsh82official@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/jjowsh/">linkedin.com/in/jjowsh</a><br>
+    <a href="https://github.com/jwsh82">github.com/jwsh82</a>
+  </div>
+</header>
+
+<main>
+  <section class="summary">
+    <h2>Profile</h2>
+    <p>Software engineer and UX designer with five years of UX experience, three years in software development, and five years in business analysis, accounting and finance. I combine UX design, software development and business process analysis to build systems that are usable, technically sound and tied to real business goals, from enterprise and logistics platforms to automation and mobile apps, with AI adoption throughout. Looking for software engineering, UX design or software architecture roles.</p>
+  </section>
+
+  <section class="experience">
+    <h2>Experience</h2>
+    <ul class="jobs">
+      <li>
+        <h3>Software Developer / UI/UX Designer</h3><span class="when">Jan 2026 – Present</span>
+        <p class="sub">Larga International Logistics Inc.</p>
+        <p class="note">Designs and builds internal web apps for logistics operations, including Arrival Tracker and LargaCount.</p>
+      </li>
+      <li>
+        <h3>Head Operations Admin</h3><span class="when">Jan 2026 – Mar 2026</span>
+        <p class="sub">Cartimar Commercial Arcade &amp; Suites (CCAS)</p>
+      </li>
+      <li>
+        <h3>Central Analytics Data Science</h3><span class="when">Jul 2019 – Dec 2025</span>
+        <p class="sub">Deutsche Bank AG</p>
+      </li>
+      <li>
+        <h3>IT Senior Software Admin</h3><span class="when">Jun 2016 – Dec 2017</span>
+        <p class="sub">Cloud IO</p>
+      </li>
+      <li>
+        <h3>Operations Supervisor</h3><span class="when">Sep 2014 – May 2016</span>
+        <p class="sub">Solaire Resort and Casino</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Core</dt>
+      <dd>Software Development, UX/UI Design, Business Analysis, Data Analytics</dd>
+      <dt>Operations</dt>
+      <dd>Operations Management, Process Automation, Team Leadership</dd>
+      <dt>Growing in</dt>
+      <dd>AI Integration, Software Architecture</dd>
+      <dt>Technologies</dt>
+      <dd>JavaScript, HTML and CSS, PHP, CodeIgniter 4, MySQL and MariaDB, PostgreSQL and Supabase, Frappe HR, Docker</dd>
+      <dt>Languages</dt>
+      <dd>English, Tagalog</dd>
+    </dl>
+  </section>
+
+  <section class="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <h3>Arrival Tracker</h3>
+        <p>Tracks every container from arrival to empty return, with the most overdue first.</p>
+        <p class="stack">JavaScript, PHP, MariaDB</p>
+      </li>
+      <li>
+        <h3>Saju HR</h3>
+        <p>A branded HR system with employees, attendance, leave and payroll.</p>
+        <p class="stack">Frappe HR, Docker</p>
+      </li>
+      <li>
+        <h3>My Accounting</h3>
+        <p>Invoices, bills and payments that post their own journal entries, plus stock and reports.</p>
+        <p class="stack">JavaScript, Supabase, PostgreSQL</p>
+      </li>
+      <li>
+        <h3>SOLoan</h3>
+        <p>A loan platform for personal, salary and business loans, with every cost shown before signing.</p>
+        <p class="stack">CodeIgniter 4, PHP</p>
+      </li>
+      <li>
+        <h3>LargaCount</h3>
+        <p>Inventory and supply management: stock in, approved requests, releases and counts.</p>
+        <p class="stack">CodeIgniter 4, MySQL</p>
+      </li>
+      <li>
+        <h3>Translogistica website</h3>
+        <p>A redesign of a freight forwarder's website, with quote and contact forms.</p>
+        <p class="stack">HTML, CSS, JavaScript</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="education">
+    <h2>Education</h2>
+    <ul class="schools">
+      <li>
+        <h3>Bachelor of Science in Data Analytics</h3><span class="when">2022 – 2024</span>
+        <p class="sub">University of Cordillera, Baguio, Philippines</p>
+      </li>
+      <li>
+        <h3>Bachelor of Science in Business Administration, Major in Banking Financials</h3><span class="when">2011 – 2015</span>
+        <p class="sub">De La Salle University</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="certs">
+    <h2>Certificates</h2>
+    <ul class="trio">
+      <li><h3>World Leadership Program</h3><p class="sub">De La Salle University, 2023</p></li>
+      <li><h3>Data Science Training</h3><p class="sub">Singapore, 2022</p></li>
+      <li><h3>Global Analytical Leadership</h3><p class="sub">Baguio, 2019</p></li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>

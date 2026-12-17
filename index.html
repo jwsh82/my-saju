@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Saju</title>
+<meta name="theme-color" content="#0d1530">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="bar" id="bar">
+  <a class="bar-name" href="#top"></a>
+  <button class="bar-menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Sections"></nav>
+</header>
+
+<main id="top">
+  <!-- Night. Layers are added by js/main.js -->
+  <section class="opening" data-scene="opening">
+    <div class="stage">
+      <div class="layers" aria-hidden="true"></div>
+      <div class="shade shade-bottom"></div>
+      <div class="opening-text">
+        <h1 class="sr"></h1>
+        <p class="opening-name"></p>
+        <p class="opening-role"></p>
+      </div>
+      <a class="cue" href="#about" aria-label="Scroll to About me"></a>
+    </div>
+  </section>
+
+  <section class="about" data-section="about">
+    <span class="anchor" id="about"></span>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>About me</h2>
+        <div class="about-body"></div>
+        <dl class="facts"></dl>
+      </div>
+      <div class="portrait"></div>
+    </div>
+    <div class="about-ridge"><img src="images/ridge-about.webp" alt="" width="1980" height="506" loading="lazy"></div>
+  </section>
+
+  <section class="experience" data-section="experience">
+    <span class="anchor" id="experience"></span>
+    <div class="cliff-track" aria-hidden="true">
+      <div class="cliff-stage">
+        <div class="cliff"></div>
+        <svg class="cliff-lines"></svg>
+        <div class="shade shade-bottom"></div>
+      </div>
+    </div>
+    <div class="jobs">
+      <h2>Experience</h2>
+      <ol class="job-list"></ol>
+    </div>
+  </section>
+
+  <!-- Just before dawn -->
+  <section class="skills" data-section="skills" data-scene="skills">
+    <span class="anchor" id="skills"></span>
+    <div class="stage">
+      <div class="layers" aria-hidden="true"></div>
+      <div class="shade shade-top"></div>
+      <div class="shade shade-bottom"></div>
+      <div class="skills-head">
+        <h2>Skills</h2>
+        <p class="skills-hint">The closer the peak, the more I use it.</p>
+        <p class="skills-more"></p>
+      </div>
+      <div class="peaks" aria-hidden="true"></div>
+    </div>
+    <div class="skills-list"></div>
+  </section>
+
+  <section class="projects" data-section="projects">
+    <span class="anchor" id="projects"></span>
+    <img class="projects-ridge" src="images/ridge-projects.webp" alt="" width="1980" height="506" loading="lazy">
+    <h2>Projects</h2>
+    <div class="project-groups"></div>
+  </section>
+
+  <section class="records" data-section="records">
+    <div class="record-col" data-list="education"><h2>Education</h2><ul></ul></div>
+    <div class="record-col" data-list="certificates"><h2>Certificates</h2><ul></ul></div>
+  </section>
+
+  <!-- Sunrise -->
+  <section class="contact" data-section="contact" data-scene="contact">
+    <span class="anchor" id="contact"></span>
+    <div class="stage">
+      <div class="layers" aria-hidden="true"></div>
+      <div class="dusk" aria-hidden="true"></div>
+      <div class="shade shade-top"></div>
+      <div class="contact-text">
+        <h2>Let’s talk</h2>
+        <div class="contact-actions"></div>
+      </div>
+      <footer class="foot"><span class="foot-name"></span><ul class="foot-links"></ul></footer>
+    </div>
+  </section>
+</main>
+
+<noscript><p class="nojs">This page needs JavaScript turned on to show its content.</p></noscript>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
